@@ -29,7 +29,7 @@ The UI uses *Segoe UI* and *Consolas*, so it looks as intended on Windows. Other
 ## Running
 
 ```bash
-python scale_config_tool.py
+python upload.py
 ```
 
 Run it from the script's folder. Settings are saved to `scale_config.json` in the **current working directory**, so starting the app from a different folder starts with blank settings.
